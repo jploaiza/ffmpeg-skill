@@ -1,0 +1,32 @@
+# Vector databases
+*.db
+*.db-shm
+*.db-wal
+
+# Ruflo / claude-flow runtime
+.claude-flow/logs/
+.claude-flow/sessions/
+.claude-flow/data/
+.swarm/
+
+# Claude Code internal helpers (machine-specific)
+.claude/helpers/
+.claude/skills/
+.claude/commands/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+*.log
+
+# Temp
+/tmp/
+*.tmp
